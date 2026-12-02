@@ -1,0 +1,5 @@
+.env
+*.log
+running.lock
+prompt_temp.txt
+.DS_Store
